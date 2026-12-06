@@ -1,0 +1,566 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Deposits | WISDOM CAPITAL</title>
+
+<style>
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: #080f1d;
+  color: white;
+  font-family: Arial, sans-serif;
+  line-height: 1.7;
+}
+
+header {
+  background: #101b2e;
+  padding: 22px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.logo {
+  color: #d9b45b;
+  font-size: 22px;
+  font-weight: bold;
+}
+
+nav {
+  display: flex;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+nav a {
+  color: #c5d0df;
+  text-decoration: none;
+  font-size: 13px;
+}
+
+nav a:hover {
+  color: #d9b45b;
+}
+
+.container {
+  max-width: 1100px;
+  width: 90%;
+  margin: auto;
+}
+
+.hero {
+  padding: 55px 0;
+  text-align: center;
+}
+
+.hero h1 {
+  color: #d9b45b;
+  font-size: 38px;
+}
+
+.hero p {
+  color: #aab8cb;
+  max-width: 700px;
+  margin: 15px auto;
+}
+
+.notice {
+  background: #302819;
+  border: 1px solid #9b7838;
+  color: #f0dba6;
+  padding: 18px;
+  border-radius: 10px;
+  margin: 20px 0;
+  font-size: 13px;
+}
+
+.section-title {
+  font-size: 23px;
+  margin: 40px 0 20px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(220px,1fr));
+  gap: 18px;
+}
+
+.card {
+  background: #111e32;
+  border: 1px solid #293951;
+  padding: 22px;
+  border-radius: 12px;
+}
+
+.card h3 {
+  color: #d9b45b;
+  margin-bottom: 10px;
+}
+
+.card p {
+  color: #aab8cb;
+  font-size: 13px;
+}
+
+.icon {
+  font-size: 35px;
+  margin-bottom: 12px;
+}
+
+img {
+  width: 100%;
+  height: 190px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.steps {
+  counter-reset: step;
+}
+
+.step {
+  background: #111e32;
+  border: 1px solid #293951;
+  padding: 20px;
+  border-radius: 10px;
+  margin-bottom: 13px;
+}
+
+.step h3 {
+  color: #d9b45b;
+}
+
+label {
+  display: block;
+  color: #c5d0df;
+  margin: 15px 0 7px;
+  font-size: 13px;
+}
+
+input, select {
+  width: 100%;
+  padding: 14px;
+  background: #080f1d;
+  border: 1px solid #34445d;
+  color: white;
+  border-radius: 7px;
+  font-size: 15px;
+}
+
+button {
+  width: 100%;
+  padding: 15px;
+  margin-top: 20px;
+  background: #d9b45b;
+  color: #101827;
+  border: none;
+  border-radius: 7px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.result {
+  display: none;
+  background: #1b304a;
+  padding: 18px;
+  border-radius: 9px;
+  margin-top: 20px;
+}
+
+.video-box {
+  background: #111e32;
+  padding: 22px;
+  border-radius: 12px;
+  border: 1px solid #293951;
+}
+
+.video-box iframe {
+  width: 100%;
+  aspect-ratio: 16/9;
+  border: none;
+  border-radius: 8px;
+}
+
+.faq {
+  padding: 18px;
+  background: #111e32;
+  border-radius: 9px;
+  margin-bottom: 12px;
+}
+
+.faq h3 {
+  color: #d9b45b;
+  font-size: 16px;
+}
+
+.faq p {
+  color: #aab8cb;
+  font-size: 13px;
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin: 30px 0 50px;
+}
+
+.actions a {
+  background: #d9b45b;
+  color: #101827;
+  padding: 13px 20px;
+  text-decoration: none;
+  border-radius: 7px;
+  font-weight: bold;
+}
+
+.actions a.secondary {
+  background: #17263d;
+  color: white;
+  border: 1px solid #34445d;
+}
+
+footer {
+  background: #101b2e;
+  text-align: center;
+  padding: 30px;
+  color: #aab8cb;
+  font-size: 12px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">WISDOM CAPITAL</div>
+
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="dashboard.html">Dashboard</a>
+    <a href="crypto.html">Crypto</a>
+    <a href="stocks.html">Stocks</a>
+    <a href="forex.html">Forex</a>
+    <a href="deposit.html">Deposit</a>
+    <a href="withdrawal.html">Withdrawal</a>
+  </nav>
+</header>
+
+<main class="container">
+
+<section class="hero">
+  <h1>Deposit Centre</h1>
+
+  <p>
+    Understand how deposits work in modern financial
+    platforms. Explore payment methods, transaction
+    processes and important security considerations.
+  </p>
+</section>
+
+<div class="notice">
+  <strong>EDUCATIONAL DEMONSTRATION</strong><br>
+  This page demonstrates a deposit interface for a
+  financial technology portfolio project. No money is
+  accepted, transferred or deposited. No payment details
+  should be entered here.
+</div>
+
+<h2 class="section-title">Understanding Deposits</h2>
+
+<div class="grid">
+
+  <div class="card">
+    <div class="icon">🏦</div>
+    <h3>Bank Transfers</h3>
+    <p>
+      Learn how bank transfers move funds between
+      financial institutions and how transaction
+      references help identify payments.
+    </p>
+  </div>
+
+  <div class="card">
+    <div class="icon">💳</div>
+    <h3>Card Payments</h3>
+    <p>
+      Understand how card payment networks,
+      payment processors and transaction
+      authorisations work.
+    </p>
+  </div>
+
+  <div class="card">
+    <div class="icon">₿</div>
+    <h3>Cryptocurrency</h3>
+    <p>
+      Discover blockchain transactions,
+      digital wallets, network confirmations
+      and cryptocurrency transfer risks.
+    </p>
+  </div>
+
+  <div class="card">
+    <div class="icon">🌍</div>
+    <h3>International Payments</h3>
+    <p>
+      Explore international transfers,
+      currency conversion and cross-border
+      payment systems.
+    </p>
+  </div>
+
+</div>
+
+<h2 class="section-title">How Deposits Work</h2>
+
+<div class="steps">
+
+  <div class="step">
+    <h3>01. Choose a payment method</h3>
+    <p class="muted">
+      A financial platform explains which authorised
+      payment methods are supported.
+    </p>
+  </div>
+
+  <div class="step">
+    <h3>02. Enter transaction information</h3>
+    <p class="muted">
+      The customer follows the provider's secure
+      payment instructions.
+    </p>
+  </div>
+
+  <div class="step">
+    <h3>03. Payment verification</h3>
+    <p class="muted">
+      The payment provider verifies whether a
+      transaction has actually been completed.
+    </p>
+  </div>
+
+  <div class="step">
+    <h3>04. Account reconciliation</h3>
+    <p class="muted">
+      The platform's authorised backend reconciles
+      verified transactions with the appropriate account.
+    </p>
+  </div>
+
+</div>
+
+<h2 class="section-title">Deposit Interface Preview</h2>
+
+<div class="card">
+
+  <h3>Example Deposit Workflow</h3>
+
+  <p>
+    This interactive preview demonstrates how a deposit
+    amount might be selected on a financial website.
+  </p>
+
+  <label>Example currency</label>
+
+  <select id="currency">
+    <option value="USD">USD - US Dollar</option>
+    <option value="EUR">EUR - Euro</option>
+    <option value="GBP">GBP - British Pound</option>
+    <option value="NGN">NGN - Nigerian Naira</option>
+  </select>
+
+  <label>Example amount</label>
+
+  <input
+    type="number"
+    id="amount"
+    min="1"
+    max="1000000"
+    placeholder="Enter demonstration amount"
+  >
+
+  <button onclick="previewDeposit()">
+    Preview Demonstration
+  </button>
+
+  <div class="result" id="result"></div>
+
+</div>
+
+<h2 class="section-title">Deposit Security</h2>
+
+<div class="grid">
+
+  <div class="card">
+    <div class="icon">🔐</div>
+    <h3>Secure Connections</h3>
+    <p>
+      Financial websites should use HTTPS
+      and appropriate security controls.
+    </p>
+  </div>
+
+  <div class="card">
+    <div class="icon">🛡️</div>
+    <h3>Fraud Prevention</h3>
+    <p>
+      Learn how identity verification,
+      monitoring and transaction controls
+      help reduce payment fraud.
+    </p>
+  </div>
+
+  <div class="card">
+    <div class="icon">📋</div>
+    <h3>Transaction Records</h3>
+    <p>
+      Understand why payment confirmations
+      and accurate transaction records matter.
+    </p>
+  </div>
+
+</div>
+
+<h2 class="section-title">Video Learning Centre</h2>
+
+<div class="video-box">
+
+  <h3 style="color:#d9b45b;margin-bottom:12px">
+    Understanding Digital Payments
+  </h3>
+
+  <iframe
+    src="https://www.youtube.com/embed/WOvg00FnmsU"
+    title="Website and HTML educational demonstration"
+    loading="lazy"
+    allowfullscreen>
+  </iframe>
+
+  <p class="muted" style="margin-top:12px">
+    Educational video about building websites and
+    understanding how online interfaces work.
+  </p>
+
+</div>
+
+<h2 class="section-title">Frequently Asked Questions</h2>
+
+<div class="faq">
+  <h3>What is a deposit?</h3>
+  <p>
+    A deposit is money transferred into a bank account
+    or another financial account.
+  </p>
+</div>
+
+<div class="faq">
+  <h3>How long does a bank transfer take?</h3>
+  <p>
+    Processing time depends on the payment provider,
+    banking system and transfer method.
+  </p>
+</div>
+
+<div class="faq">
+  <h3>Are cryptocurrency deposits reversible?</h3>
+  <p>
+    Many blockchain transactions are irreversible.
+    Always verify the destination address and network.
+  </p>
+</div>
+
+<div class="faq">
+  <h3>Does this website accept deposits?</h3>
+  <p>
+    No. This is an educational website demonstration.
+    It does not accept or process payments.
+  </p>
+</div>
+
+<h2 class="section-title">Explore More</h2>
+
+<div class="actions">
+  <a href="dashboard.html">Dashboard</a>
+  <a href="crypto.html" class="secondary">Cryptocurrency</a>
+  <a href="stocks.html" class="secondary">Stocks</a>
+  <a href="forex.html" class="secondary">Forex</a>
+  <a href="withdrawal.html" class="secondary">Withdrawals</a>
+</div>
+
+</main>
+
+<footer>
+  <strong style="color:#d9b45b">WISDOM CAPITAL</strong>
+
+  <br>
+  All Investments. One Platform.
+
+  <br>
+  Educational demonstration only.
+  No real deposits or payment processing.
+
+  <br>
+  © 2026 WISDOM CAPITAL
+</footer>
+
+<script>
+function previewDeposit() {
+
+  const amount = Number(
+    document.getElementById("amount").value
+  );
+
+  const currency =
+    document.getElementById("currency").value;
+
+  const result =
+    document.getElementById("result");
+
+  result.style.display = "block";
+
+  if (
+    !Number.isFinite(amount) ||
+    amount <= 0 ||
+    amount > 1000000
+  ) {
+    result.innerHTML =
+      "Please enter a valid demonstration amount.";
+    return;
+  }
+
+  result.innerHTML = `
+    <strong style="color:#d9b45b">
+      Demonstration Preview
+    </strong>
+    <br><br>
+
+    Example amount:
+    ${amount.toLocaleString("en-US")}
+    ${currency}
+
+    <br><br>
+
+    Status: SIMULATION ONLY
+
+    <br><br>
+
+    No payment has been initiated.
+    No funds have been received.
+    No account balance has changed.
+  `;
+}
+</script>
+
+</body>
+</html>
