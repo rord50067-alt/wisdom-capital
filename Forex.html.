@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Forex Markets | Wisdom Capital</title>
+
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#080e1b;color:#fff;font-family:Arial,sans-serif}
+header{background:#101c30;padding:20px 5%;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:15px}
+.logo{color:#d9b45b;font-weight:bold;font-size:22px}
+nav{display:flex;gap:15px;flex-wrap:wrap}
+nav a{color:#ccd5e2;text-decoration:none;font-size:13px}
+nav a:hover{color:#d9b45b}
+.container{max-width:1100px;width:90%;margin:auto}
+.hero{padding:55px 0 30px}
+.hero h1{font-size:38px;color:#d9b45b}
+.hero p{color:#aab8cb;line-height:1.8;max-width:700px}
+.notice{background:#302819;border:1px solid #9b7838;padding:16px;border-radius:9px;color:#f1d99f;line-height:1.7;font-size:13px;margin:25px 0}
+.title{margin:38px 0 18px;font-size:22px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:17px}
+.card{background:#111e32;border:1px solid #293951;border-radius:12px;padding:21px}
+.card h3{margin-top:0}
+.muted{color:#aab8cb;font-size:13px;line-height:1.7}
+.pair{color:#d9b45b;font-size:13px;font-weight:bold}
+.price{font-size:25px;font-weight:bold;margin:15px 0}
+.up{color:#43cf92;font-size:13px}
+.down{color:#ff7777;font-size:13px}
+.panel{background:#111e32;border:1px solid #293951;padding:24px;border-radius:12px;margin-bottom:20px}
+label{display:block;margin:15px 0 8px;color:#cbd5e2;font-size:13px}
+input,select{width:100%;padding:14px;border-radius:7px;background:#081323;border:1px solid #34445d;color:white;font-size:15px}
+button{width:100%;padding:14px;margin-top:18px;background:#d9b45b;color:#101827;border:0;border-radius:7px;font-weight:bold;font-size:14px}
+.result{background:#1c304b;padding:17px;margin-top:17px;border-radius:8px;display:none;line-height:1.8}
+.info{background:#111e32;padding:22px;border-radius:12px;margin-top:18px;color:#aab8cb;line-height:1.8}
+.actions{display:flex;flex-wrap:wrap;gap:12px;margin:30px 0 50px}
+.actions a{background:#d9b45b;color:#101827;padding:13px 20px;text-decoration:none;border-radius:7px;font-weight:bold;font-size:13px}
+.actions a.secondary{background:#17263d;color:white;border:1px solid #34445d}
+footer{text-align:center;padding:30px;background:#101c30;color:#aab8cb;font-size:12px;line-height:1.8}
+</style>
+</head>
+
+<body>
+
+<header>
+<div class="logo">WISDOM CAPITAL</div>
+<nav>
+<a href="index.html">Home</a>
+<a href="dashboard.html">Dashboard</a>
+<a href="crypto.html">Crypto</a>
+<a href="stocks.html">Stocks</a>
+<a href="forex.html">Forex</a>
+<a href="deposit.html">Deposit</a>
+<a href="withdrawal.html">Withdrawal</a>
+</nav>
+</header>
+
+<main class="container">
+
+<section class="hero">
+<div class="pair">GLOBAL CURRENCY MARKETS</div>
+<h1>Foreign Exchange Market</h1>
+<p>
+Explore the international foreign exchange market.
+Understand currency pairs, exchange rates, market movements
+and the technology behind global currency trading.
+</p>
+</section>
+
+<div class="notice">
+<strong>DEMONSTRATION PLATFORM</strong><br>
+All currency prices and movements below are fictional examples.
+They are not live exchange rates, trading recommendations
+or actual investment returns.
+</div>
+
+<h2 class="title">Currency Market Overview</h2>
+
+<section class="grid">
+
+<div class="card">
+<div class="pair">EUR / USD</div>
+<h3>Euro / US Dollar</h3>
+<div class="price">1.0845</div>
+<div class="up">+0.35% Example</div>
+<p class="muted">Illustrative currency quotation.</p>
+</div>
+
+<div class="card">
+<div class="pair">GBP / USD</div>
+<h3>British Pound / US Dollar</h3>
+<div class="price">1.2710</div>
+<div class="up">+0.18% Example</div>
+<p class="muted">Illustrative currency quotation.</p>
+</div>
+
+<div class="card">
+<div class="pair">USD / JPY</div>
+<h3>US Dollar / Japanese Yen</h3>
+<div class="price">149.25</div>
+<div class="down">-0.22% Example</div>
+<p class="muted">Illustrative currency quotation.</p>
+</div>
+
+<div class="card">
+<div class="pair">AUD / USD</div>
+<h3>Australian Dollar / US Dollar</h3>
+<div class="price">0.6540</div>
+<div class="up">+0.12% Example</div>
+<p class="muted">Illustrative currency quotation.</p>
+</div>
+
+</section>
+
+<h2 class="title">Currency Converter</h2>
+
+<div class="panel">
+<p class="muted">
+Convert currencies using illustrative demonstration rates.
+These rates are not live market quotations.
+</p>
+
+<label>Amount</label>
+<input type="number" id="amount" value="100" min="0">
+
+<label>Convert from</label>
+<select id="from">
+<option value="1">USD - US Dollar</option>
+<option value="0.92">EUR - Euro</option>
+<option value="0.79">GBP - British Pound</option>
+<option value="150">JPY - Japanese Yen</option>
+<option value="1550">NGN - Nigerian Naira</option>
+</select>
+
+<label>Convert to</label>
+<select id="to">
+<option value="0.92">EUR - Euro</option>
+<option value="1">USD - US Dollar</option>
+<option value="0.79">GBP - British Pound</option>
+<option value="150">JPY - Japanese Yen</option>
+<option value="1550">NGN - Nigerian Naira</option>
+</select>
+
+<button onclick="convert()">Convert Currency</button>
+
+<div class="result" id="result"></div>
+</div>
+
+<h2 class="title">Understanding Forex</h2>
+
+<section class="grid">
+
+<div class="card">
+<h3>What is Forex?</h3>
+<p class="muted">
+Forex means foreign exchange. It is the global market
+where currencies are exchanged against one another.
+</p>
+</div>
+
+<div class="card">
+<h3>Currency Pairs</h3>
+<p class="muted">
+Currencies are quoted in pairs. The first is the base
+currency and the second is the quote currency.
+</p>
+</div>
+
+<div class="card">
+<h3>Market Liquidity</h3>
+<p class="muted">
+Liquidity describes how easily an asset can be bought
+or sold without significantly affecting its price.
+</p>
+</div>
+
+<div class="card">
+<h3>Market Volatility</h3>
+<p class="muted">
+Exchange rates can move because of economic news,
+interest rates, political events and market expectations.
+</p>
+</div>
+
+</section>
+
+<h2 class="title">Forex Risk Management</h2>
+
+<div class="info">
+<strong style="color:#d9b45b">Understand leverage</strong><br>
+Leverage can magnify both potential gains and losses.
+
+<br><br>
+
+<strong style="color:#d9b45b">Understand volatility</strong><br>
+Currency prices can change rapidly, sometimes unexpectedly.
+
+<br><br>
+
+<strong style="color:#d9b45b">Protect your capital</strong><br>
+Never assume that profits are guaranteed.
+Understand the risks before considering any financial product.
+</div>
+
+<h2 class="title">Continue Exploring</h2>
+
+<div class="actions">
+<a href="crypto.html">Cryptocurrency</a>
+<a href="stocks.html" class="secondary">Stocks</a>
+<a href="index.html" class="secondary">Homepage</a>
+<a href="education.html" class="secondary">Education</a>
+</div>
+
+</main>
+
+<footer>
+<strong style="color:#d9b45b">WISDOM CAPITAL</strong><br>
+All Investments. One Platform.<br>
+Educational demonstration only. No real trading or transactions.<br>
+© 2026 WISDOM CAPITAL
+</footer>
+
+<script>
+function convert(){
+const amount=Number(document.getElementById("amount").value);
+const from=Number(document.getElementById("from").value);
+const to=Number(document.getElementById("to").value);
+const result=document.getElementById("result");
+
+if(!Number.isFinite(amount)||amount<=0){
+result.style.display="block";
+result.innerHTML="Please enter a valid amount above zero.";
+return;
+}
+
+const converted=(amount/from)*to;
+
+result.style.display="block";
+result.innerHTML=
+"<strong>Illustrative conversion result</strong><br><br>"+
+"Converted amount: "+converted.toLocaleString("en-US",{maximumFractionDigits:2})+
+"<br><br><small>Example rate only. Not a live exchange quotation.</small>";
+}
+</script>
+
+</body>
+</html>
