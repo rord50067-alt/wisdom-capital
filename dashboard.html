@@ -1,0 +1,200 @@
+<!DOCTYPE html><html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dashboard | WISDOM CAPITAL</title><style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Arial,sans-serif;background:#080f1d;color:#fff}
+.layout{display:flex;min-height:100vh}
+.sidebar{width:245px;background:#101b2e;padding:25px 16px;flex-shrink:0}
+.logo{font-size:21px;font-weight:bold;color:#d9b45b;margin-bottom:35px}
+.sidebar a{display:block;text-decoration:none;color:#b8c5d7;padding:14px;border-radius:8px;margin-bottom:6px;font-size:14px}
+.sidebar a:hover,.sidebar a.active{background:#263650;color:#d9b45b}
+.main{flex:1;min-width:0}
+header{padding:22px 25px;background:#101b2e;border-bottom:1px solid #293951;display:flex;justify-content:space-between;align-items:center;gap:15px;flex-wrap:wrap}
+header h2{font-size:20px}
+.profile{color:#d9b45b;font-size:13px}
+.container{padding:25px;max-width:1250px;margin:auto}
+.notice{background:#302819;border:1px solid #977a3e;color:#f0dba6;padding:15px;border-radius:9px;font-size:13px;line-height:1.6;margin-bottom:24px}
+.welcome{margin-bottom:25px}
+.welcome h1{font-size:29px;margin-bottom:9px}
+.muted{color:#9eacc0;font-size:13px;line-height:1.7}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:16px}
+.card{background:#111e32;border:1px solid #293951;padding:20px;border-radius:12px}
+.label{color:#aab8cb;font-size:12px}
+.value{font-size:26px;font-weight:bold;margin:15px 0 8px}
+.gold{color:#d9b45b}
+.green{color:#43cf92}
+.red{color:#ff7777}
+.section{margin-top:35px;margin-bottom:18px;font-size:20px}
+.actions{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:13px}
+.action{background:#14243a;border:1px solid #293951;border-radius:10px;padding:19px;text-align:center;text-decoration:none;color:white}
+.action span{display:block;font-size:26px;margin-bottom:9px}
+.action:hover{border-color:#d9b45b}
+.chart{height:190px;display:flex;align-items:end;gap:12px;padding-top:20px}
+.bar{flex:1;background:linear-gradient(#d9b45b,#8b692a);border-radius:5px 5px 0 0;position:relative}
+.bar small{position:absolute;bottom:-24px;width:100%;text-align:center;color:#9eacc0;font-size:10px}
+.table-wrap{overflow-x:auto;background:#111e32;border-radius:12px;border:1px solid #293951}
+table{width:100%;border-collapse:collapse;min-width:480px}
+th,td{padding:16px;text-align:left;border-bottom:1px solid #293951;font-size:13px}
+th{color:#d9b45b}
+.education{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px}
+.lesson{background:#111e32;border:1px solid #293951;border-radius:12px;overflow:hidden}
+.lesson img{width:100%;height:145px;object-fit:cover}
+.lesson-content{padding:17px}
+.lesson a{display:inline-block;color:#d9b45b;text-decoration:none;margin-top:12px;font-size:13px}
+footer{text-align:center;background:#101b2e;padding:25px;color:#9eacc0;font-size:12px;line-height:1.8}
+.menu-btn{display:none;background:#263650;color:white;border:0;padding:9px 13px;border-radius:6px}
+@media(max-width:760px){
+.layout{display:block}
+.sidebar{width:100%;display:none}
+.sidebar.show{display:block}
+.menu-btn{display:block}
+.container{padding:17px}
+header{padding:17px}
+.welcome h1{font-size:24px}
+}
+</style></head><body><div class="layout"><aside class="sidebar" id="sidebar">
+<div class="logo">WISDOM CAPITAL</div><a href="index.html">⌂ Home</a>
+<a href="dashboard.html" class="active">▦ Dashboard</a>
+<a href="crypto.html">₿ Cryptocurrency</a>
+<a href="stocks.html">📈 Stocks & Shares</a>
+<a href="forex.html">💱 Forex Market</a>
+<a href="commodities.html">🥇 Commodities</a>
+<a href="real-estate.html">🏢 Real Estate</a>
+<a href="funds.html">💼 Investment Funds</a>
+
+<hr style="border-color:#293951;margin:20px 0"><a href="deposit.html">＋ Deposit Information</a>
+<a href="withdrawal.html">↗ Withdrawal Information</a>
+<a href="education.html">📚 Learning Centre</a>
+<a href="support.html">☎ Customer Support</a>
+<a href="index.html">← Back Home</a>
+
+</aside><div class="main"><header>
+<button class="menu-btn" onclick="toggleMenu()">☰ Menu</button>
+<h2>Account Overview</h2>
+<div class="profile">WISDOM CAPITAL · DEMO</div>
+</header><main class="container"><div class="notice">
+<strong>DEMONSTRATION ACCOUNT</strong><br>
+This is a fictional dashboard created to demonstrate financial
+technology design. All balances, returns, charts and activities
+are simulated examples. No real funds are held or invested.
+</div><section class="welcome">
+<h1>Welcome to your Dashboard</h1>
+<p class="muted">Explore your example portfolio and learn how financial accounts work.</p>
+</section><section class="grid"><div class="card">
+<div class="label">Example Portfolio Value</div>
+<div class="value">$25,000.00</div>
+<div class="muted">Simulated account figure</div>
+</div><div class="card">
+<div class="label">Example Initial Amount</div>
+<div class="value">$20,000.00</div>
+<div class="muted">Illustrative starting figure</div>
+</div><div class="card">
+<div class="label">Example Market Change</div>
+<div class="value green">+$5,000.00</div>
+<div class="muted">Fictional 25% example</div>
+</div><div class="card">
+<div class="label">Account Status</div>
+<div class="value gold">DEMO</div>
+<div class="muted">No real-money account</div>
+</div></section><h2 class="section">Account Services</h2><section class="actions"><a href="deposit.html" class="action">
+<span>＋</span>Deposit Information
+</a><a href="withdrawal.html" class="action">
+<span>↗</span>Withdrawal Information
+</a><a href="crypto.html" class="action">
+<span>₿</span>Explore Crypto
+</a><a href="stocks.html" class="action">
+<span>📈</span>Explore Stocks
+</a><a href="forex.html" class="action">
+<span>💱</span>Explore Forex
+</a><a href="education.html" class="action">
+<span>📚</span>Learning Centre
+</a></section><h2 class="section">Illustrative Portfolio Performance</h2><div class="card">
+<p class="muted">Example monthly portfolio values — fictional data.</p><div class="chart">
+<div class="bar" style="height:35%"><small>Jan</small></div>
+<div class="bar" style="height:43%"><small>Feb</small></div>
+<div class="bar" style="height:39%"><small>Mar</small></div>
+<div class="bar" style="height:56%"><small>Apr</small></div>
+<div class="bar" style="height:65%"><small>May</small></div>
+<div class="bar" style="height:75%"><small>Jun</small></div>
+<div class="bar" style="height:90%"><small>Jul</small></div>
+</div>
+</div><h2 class="section">Example Asset Allocation</h2><section class="grid"><div class="card">
+<h3 class="gold">40% Cryptocurrency</h3>
+<p class="muted">Illustrative portfolio allocation.</p>
+</div><div class="card">
+<h3 class="gold">25% Stocks</h3>
+<p class="muted">Illustrative portfolio allocation.</p>
+</div><div class="card">
+<h3 class="gold">20% Forex</h3>
+<p class="muted">Illustrative portfolio allocation.</p>
+</div><div class="card">
+<h3 class="gold">15% Commodities</h3>
+<p class="muted">Illustrative portfolio allocation.</p>
+</div></section><h2 class="section">Recent Example Activity</h2><div class="table-wrap">
+<table>
+<thead>
+<tr>
+<th>Activity</th>
+<th>Category</th>
+<th>Example Amount</th>
+<th>Status</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Portfolio allocation</td>
+<td>Stocks</td>
+<td>$2,000</td>
+<td class="gold">SIMULATED</td>
+</tr>
+<tr>
+<td>Asset allocation</td>
+<td>Crypto</td>
+<td>$1,500</td>
+<td class="gold">SIMULATED</td>
+</tr>
+<tr>
+<td>Market study</td>
+<td>Forex</td>
+<td>Educational</td>
+<td class="gold">COMPLETED</td>
+</tr>
+</tbody>
+</table>
+</div><h2 class="section">Investment Learning Centre</h2><p class="muted" style="margin-bottom:18px">
+Explore educational resources about different financial markets.
+</p><section class="education"><div class="lesson">
+<img src="https://images.unsplash.com/photo-1639762681485-074b7f938ba0?w=700" alt="Blockchain technology illustration">
+<div class="lesson-content">
+<h3>Understanding Cryptocurrency</h3>
+<p class="muted">Learn about blockchain, digital assets and crypto risks.</p>
+<a href="crypto.html">Explore Lesson →</a>
+</div>
+</div><div class="lesson">
+<img src="https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?w=700" alt="Financial market charts">
+<div class="lesson-content">
+<h3>Understanding Stock Markets</h3>
+<p class="muted">Discover shares, companies and market movements.</p>
+<a href="stocks.html">Explore Lesson →</a>
+</div>
+</div><div class="lesson">
+<img src="https://images.unsplash.com/photo-1618044733300-9472054094ee?w=700" alt="Currency and finance">
+<div class="lesson-content">
+<h3>Understanding Forex</h3>
+<p class="muted">Learn about currency pairs and exchange markets.</p>
+<a href="forex.html">Explore Lesson →</a>
+</div>
+</div></section></main><footer>
+<strong style="color:#d9b45b">WISDOM CAPITAL</strong><br>
+All Investments. One Platform.<br>
+Educational demonstration only. No real funds or transactions.<br>
+© 2026 WISDOM CAPITAL
+</footer></div>
+</div><script>
+function toggleMenu(){
+document.getElementById("sidebar").classList.toggle("show");
+}
+</script></body>
+                </html>
