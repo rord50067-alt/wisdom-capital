@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Withdrawal Centre | WISDOM CAPITAL</title>
+
+<style>
+:root {
+  --gold:#d9b45b;
+  --bg:#080f1d;
+  --panel:#111e32;
+  --text:#f4f6fa;
+  --muted:#aab5c5;
+  --green:#42c994;
+}
+* {box-sizing:border-box}
+body {
+  margin:0;
+  font-family:Arial,sans-serif;
+  background:var(--bg);
+  color:var(--text);
+  line-height:1.6;
+}
+header {
+  background:#0d192b;
+  padding:18px 6%;
+  border-bottom:1px solid #26364d;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  flex-wrap:wrap;
+  gap:12px;
+}
+.logo {
+  color:var(--gold);
+  font-size:22px;
+  font-weight:bold;
+  letter-spacing:1px;
+}
+nav {display:flex;gap:15px;flex-wrap:wrap}
+nav a {
+  color:#e5eaf2;
+  text-decoration:none;
+  font-size:13px;
+}
+nav a:hover {color:var(--gold)}
+.container {width:90%;max-width:1150px;margin:auto}
+.hero {
+  padding:65px 0 45px;
+  text-align:center;
+}
+.tag {
+  color:var(--gold);
+  letter-spacing:2px;
+  font-size:12px;
+  font-weight:bold;
+}
+h1 {font-size:38px;margin:12px 0}
+.hero p {color:var(--muted);max-width:700px;margin:auto}
+.notice {
+  margin:25px auto;
+  padding:15px;
+  max-width:850px;
+  background:#392b16;
+  border:1px solid #8c6b2e;
+  border-radius:10px;
+  color:#ffe4a3;
+  font-size:13px;
+}
+.section-title {margin:45px 0 20px}
+.section-title h2 {margin-bottom:5px}
+.section-title p {color:var(--muted);margin-top:0}
+.grid {
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+  gap:18px;
+}
+.card {
+  background:var(--panel);
+  padding:22px;
+  border:1px solid #26364d;
+  border-radius:13px;
+}
+.card h3 {color:var(--gold);margin-top:0}
+.card p {color:var(--muted);font-size:14px}
+.icon {font-size:30px}
+.form-box {
+  background:var(--panel);
+  border:1px solid #34445c;
+  border-radius:15px;
+  padding:25px;
+  max-width:650px;
+  margin:25px auto;
+}
+label {display:block;margin:15px 0 6px;font-size:14px}
+input,select {
+  width:100%;
+  padding:13px;
+  background:#091426;
+  color:white;
+  border:1px solid #40516a;
+  border-radius:8px;
+  outline:none;
+}
+button {
+  width:100%;
+  padding:14px;
+  margin-top:20px;
+  background:var(--gold);
+  color:#101827;
+  border:0;
+  border-radius:8px;
+  font-weight:bold;
+  font-size:15px;
+  cursor:pointer;
+}
+button:hover {background:#edcb78}
+.result {
+  display:none;
+  margin-top:18px;
+  padding:15px;
+  border-radius:9px;
+  background:#183c35;
+  border:1px solid var(--green);
+  color:#d9ffef;
+  font-size:14px;
+}
+.steps {counter-reset:step}
+.step {
+  padding:18px;
+  margin-bottom:12px;
+  background:var(--panel);
+  border-radius:10px;
+  border-left:3px solid var(--gold);
+}
+.step h3 {margin:0 0 5px}
+.step p {margin:0;color:var(--muted);font-size:14px}
+.media {
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+  gap:18px;
+}
+.media img {
+  width:100%;
+  height:180px;
+  object-fit:cover;
+  border-radius:10px;
+}
+.media .card {padding:12px}
+.media .card p {padding:0 8px}
+.faq details {
+  background:var(--panel);
+  padding:17px;
+  border-radius:9px;
+  margin-bottom:10px;
+}
+.faq summary {cursor:pointer;color:var(--gold);font-weight:bold}
+.faq p {color:var(--muted);font-size:14px}
+footer {
+  text-align:center;
+  padding:35px 15px;
+  margin-top:60px;
+  background:#0d192b;
+  color:var(--muted);
+  font-size:13px;
+}
+footer a {color:var(--gold);text-decoration:none}
+@media(max-width:600px) {
+  h1 {font-size:29px}
+  header {justify-content:center}
+  nav {justify-content:center}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">WISDOM CAPITAL</div>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="dashboard.html">Dashboard</a>
+    <a href="crypto.html">Crypto</a>
+    <a href="stocks.html">Stocks</a>
+    <a href="forex.html">Forex</a>
+    <a href="deposit.html">Deposits</a>
+    <a href="withdrawal.html">Withdrawals</a>
+  </nav>
+</header>
+
+<main class="container">
+
+<section class="hero">
+  <div class="tag">ACCOUNT SERVICES</div>
+  <h1>Withdrawal Centre</h1>
+  <p>
+    Learn how withdrawals work, explore common payment methods,
+    and understand the security checks used by financial platforms.
+  </p>
+  <div class="notice">
+    <strong>DEMONSTRATION WEBSITE:</strong>
+    This is an educational portfolio project. All balances,
+    examples and demonstrations are simulated. No real money
+    is held, transferred or withdrawn through this website.
+  </div>
+</section>
+
+<section>
+  <div class="section-title">
+    <h2>Withdrawal Methods</h2>
+    <p>Explore common ways financial platforms may return funds to customers.</p>
+  </div>
+
+  <div class="grid">
+    <div class="card">
+      <div class="icon">🏦</div>
+      <h3>Bank Transfer</h3>
+      <p>Funds may be sent to a verified bank account through supported banking networks.</p>
+    </div>
+
+    <div class="card">
+      <div class="icon">💳</div>
+      <h3>Card Refund</h3>
+      <p>Eligible card transactions may be returned to the original payment card.</p>
+    </div>
+
+    <div class="card">
+      <div class="icon">₿</div>
+      <h3>Crypto Transfer</h3>
+      <p>Some platforms support digital-asset transfers to compatible external wallets.</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="section-title">
+    <h2>Withdrawal Process</h2>
+    <p>Understand the typical stages involved in a withdrawal request.</p>
+  </div>
+
+  <div class="steps">
+    <div class="step">
+      <h3>01. Account Verification</h3>
+      <p>Platforms may verify account ownership and identity before processing withdrawals.</p>
+    </div>
+
+    <div class="step">
+      <h3>02. Choose a Payment Method</h3>
+      <p>The customer selects an available and supported withdrawal method.</p>
+    </div>
+
+    <div class="step">
+      <h3>03. Security Review</h3>
+      <p>Transactions may be checked for unusual activity and compliance requirements.</p>
+    </div>
+
+    <div class="step">
+      <h3>04. Processing and Confirmation</h3>
+      <p>Once approved, the platform processes the transaction and provides an appropriate status update.</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="section-title">
+    <h2>Interactive Withdrawal Demonstration</h2>
+    <p>Try the sample interface. It does not connect to a bank or payment provider.</p>
+  </div>
+
+  <div class="form-box">
+    <h3 style="color:var(--gold);margin-top:0">Withdrawal Calculator</h3>
+
+    <label for="balance">Illustrative account balance (USD)</label>
+    <input id="balance" type="number" value="2500" min="0" step="0.01">
+
+    <label for="amount">Illustrative withdrawal amount (USD)</label>
+    <input id="amount" type="number" placeholder="Enter an amount" min="0.01" step="0.01">
+
+    <label for="method">Choose a demonstration method</label>
+    <select id="method">
+      <option value="Bank Transfer">Bank Transfer</option>
+      <option value="Card Refund">Card Refund</option>
+      <option value="Crypto Transfer">Crypto Transfer</option>
+    </select>
+
+    <button type="button" onclick="simulateWithdrawal()">Preview Demonstration</button>
+
+    <div class="result" id="result" aria-live="polite"></div>
+  </div>
+</section>
+
+<section>
+  <div class="section-title">
+    <h2>Example Transaction History</h2>
+    <p>Fictional examples showing how transaction records may be displayed.</p>
+  </div>
+
+  <div class="card">
+    <div style="display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap">
+      <div>
+        <strong>Sample transaction A</strong>
+        <p>Bank transfer · Example only</p>
+      </div>
+      <strong style="color:var(--gold)">Illustrative</strong>
+    </div>
+    <hr style="border-color:#34445c">
+    <div style="display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap">
+      <div>
+        <strong>Sample transaction B</strong>
+        <p>Card refund · Example only</p>
+      </div>
+      <strong style="color:var(--gold)">Illustrative</strong>
+    </div>
+    <hr style="border-color:#34445c">
+    <div style="display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap">
+      <div>
+        <strong>Sample transaction C</strong>
+        <p>Crypto transfer · Example only</p>
+      </div>
+      <strong style="color:var(--gold)">Illustrative</strong>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="section-title">
+    <h2>Learn About Financial Security</h2>
+    <p>Important concepts to understand before using any financial platform.</p>
+  </div>
+
+  <div class="media">
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1563013544-824ae1b704d3?auto=format&fit=crop&w=900&q=80" alt="Online payment security">
+      <h3>Online Payment Safety</h3>
+      <p>Learn why secure connections, strong passwords and account verification matter.</p>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1554224155-6726b3ff858f?auto=format&fit=crop&w=900&q=80" alt="Financial planning documents">
+      <h3>Financial Record Keeping</h3>
+      <p>Understand why transaction records and clear statements are important.</p>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1639762681485-074b7f938ba0?auto=format&fit=crop&w=900&q=80" alt="Digital finance technology">
+      <h3>Digital Finance</h3>
+      <p>Explore how technology supports modern financial services and digital transactions.</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="section-title">
+    <h2>Frequently Asked Questions</h2>
+  </div>
+
+  <div class="faq">
+    <details>
+      <summary>How long can a withdrawal take?</summary>
+      <p>Processing times vary depending on the provider, payment method, banking network and verification requirements.</p>
+    </details>
+
+    <details>
+      <summary>Why might a withdrawal be delayed?</summary>
+      <p>Possible reasons include incomplete verification, incorrect payment information, security reviews or provider delays.</p>
+    </details>
+
+    <details>
+      <summary>Are there withdrawal fees?</summary>
+      <p>Fees depend on the financial platform and payment provider. Always review the official fee schedule before making a transaction.</p>
+    </details>
+
+    <details>
+      <summary>Can I make a real withdrawal on this website?</summary>
+      <p>No. WISDOM CAPITAL is currently a static educational demonstration. It has no payment processing or financial account backend.</p>
+    </details>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="logo">WISDOM CAPITAL</div>
+  <p>Financial education · Digital technology · Learning resources</p>
+  <p>Educational demonstration only. Not a bank, broker or licensed investment service.</p>
+  <p>
+    <a href="index.html">Home</a> |
+    <a href="dashboard.html">Dashboard</a> |
+    <a href="support.html">Support</a>
+  </p>
+  <p>© 2026 WISDOM CAPITAL. All rights reserved.</p>
+</footer>
+
+<script>
+function simulateWithdrawal() {
+  const balance = Number(document.getElementById("balance").value);
+  const amount = Number(document.getElementById("amount").value);
+  const method = document.getElementById("method").value;
+  const result = document.getElementById("result");
+
+  result.style.display = "block";
+
+  if (!Number.isFinite(balance) || !Number.isFinite(amount) ||
+      balance < 0 || amount <= 0) {
+    result.textContent = "Please enter a valid balance and an amount greater than zero.";
+    return;
+  }
+
+  if (amount > balance) {
+    result.textContent = "The demonstration amount cannot be greater than the illustrative balance.";
+    return;
+  }
+
+  const remaining = balance - amount;
+
+  result.innerHTML =
+    "<strong>DEMO PREVIEW — NOT A REAL TRANSACTION</strong><br><br>" +
+    "Method: " + method + "<br>" +
+    "Illustrative amount: $" + amount.toFixed(2) + "<br>" +
+    "Illustrative remaining balance: $" + remaining.toFixed(2) +
+    "<br><br>No withdrawal request was sent. No money was moved. " +
+    "This is only a local website demonstration.";
+}
+</script>
+
+</body>
+  </html>
