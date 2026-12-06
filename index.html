@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>WISDOM CAPITAL</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #07111f;
+    color: white;
+}
+
+header {
+    background: #0d1b2d;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #24364d;
+}
+
+.logo {
+    font-size: 22px;
+    font-weight: bold;
+    color: #d9b45b;
+}
+
+.menu {
+    padding: 15px;
+    background: #102239;
+    display: flex;
+    gap: 20px;
+    overflow-x: auto;
+}
+
+.menu a {
+    color: white;
+    text-decoration: none;
+    white-space: nowrap;
+    font-size: 14px;
+}
+
+.menu a:hover {
+    color: #d9b45b;
+}
+
+.hero {
+    padding: 55px 20px;
+    text-align: center;
+    background: linear-gradient(135deg, #102944, #07111f);
+}
+
+.hero h1 {
+    font-size: 35px;
+    margin-bottom: 15px;
+}
+
+.hero h1 span {
+    color: #d9b45b;
+}
+
+.hero p {
+    color: #bdc9d8;
+    line-height: 1.7;
+    max-width: 600px;
+    margin: auto;
+}
+
+.button {
+    display: inline-block;
+    background: #d9b45b;
+    color: #07111f;
+    padding: 13px 25px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+    margin-top: 22px;
+}
+
+.container {
+    padding: 30px 18px;
+    max-width: 1100px;
+    margin: auto;
+}
+
+.section-title {
+    font-size: 23px;
+    margin-bottom: 20px;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(145px, 1fr));
+    gap: 15px;
+}
+
+.card {
+    background: #102239;
+    border: 1px solid #263c55;
+    border-radius: 10px;
+    padding: 22px 15px;
+    text-decoration: none;
+    color: white;
+    transition: 0.2s;
+}
+
+.card:hover {
+    border-color: #d9b45b;
+    transform: translateY(-3px);
+}
+
+.icon {
+    font-size: 30px;
+    margin-bottom: 12px;
+}
+
+.card h3 {
+    margin-bottom: 8px;
+    font-size: 17px;
+}
+
+.card p {
+    color: #aab8c8;
+    font-size: 13px;
+    line-height: 1.5;
+}
+
+.actions {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+}
+
+.action {
+    text-align: center;
+    padding: 20px 10px;
+    background: #102239;
+    border: 1px solid #263c55;
+    border-radius: 9px;
+    color: white;
+    text-decoration: none;
+}
+
+.action strong {
+    display: block;
+    color: #d9b45b;
+    margin-bottom: 8px;
+}
+
+.notice {
+    background: #18283b;
+    border-left: 4px solid #d9b45b;
+    padding: 18px;
+    border-radius: 5px;
+    color: #bdc9d8;
+    line-height: 1.6;
+    font-size: 13px;
+}
+
+footer {
+    text-align: center;
+    padding: 30px 15px;
+    background: #0d1b2d;
+    color: #9eacbd;
+    font-size: 13px;
+    line-height: 1.8;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">WISDOM CAPITAL</div>
+    <div>☰</div>
+</header>
+
+<nav class="menu">
+    <a href="index.html">Home</a>
+    <a href="dashboard.html">Dashboard</a>
+    <a href="crypto.html">Crypto</a>
+    <a href="stocks.html">Stocks</a>
+    <a href="forex.html">Forex</a>
+    <a href="deposit.html">Deposit</a>
+    <a href="withdrawal.html">Withdrawal</a>
+</nav>
+
+<section class="hero">
+    <h1>Welcome to <span>WISDOM CAPITAL</span></h1>
+
+    <p>
+        Explore different investment markets, discover financial
+        opportunities and learn how the world of investing works.
+        Everything organised in one platform.
+    </p>
+
+    <a href="dashboard.html" class="button">
+        Explore Platform
+    </a>
+</section>
+
+<div class="container">
+
+    <h2 class="section-title">Investment Markets</h2>
+
+    <div class="cards">
+
+        <a href="crypto.html" class="card">
+            <div class="icon">₿</div>
+            <h3>Cryptocurrency</h3>
+            <p>Discover Bitcoin, Ethereum and digital assets.</p>
+        </a>
+
+        <a href="stocks.html" class="card">
+            <div class="icon">📈</div>
+            <h3>Stocks & Shares</h3>
+            <p>Learn about companies and stock markets.</p>
+        </a>
+
+        <a href="forex.html" class="card">
+            <div class="icon">💱</div>
+            <h3>Forex Trading</h3>
+            <p>Explore international currency markets.</p>
+        </a>
+
+        <a href="commodities.html" class="card">
+            <div class="icon">🥇</div>
+            <h3>Commodities</h3>
+            <p>Discover gold, silver, oil and other resources.</p>
+        </a>
+
+        <a href="real-estate.html" class="card">
+            <div class="icon">🏢</div>
+            <h3>Real Estate</h3>
+            <p>Learn about property and real estate investing.</p>
+        </a>
+
+        <a href="funds.html" class="card">
+            <div class="icon">💼</div>
+            <h3>Investment Funds</h3>
+            <p>Understand funds and diversified portfolios.</p>
+        </a>
+
+    </div>
+</div>
+
+<div class="container">
+
+    <h2 class="section-title">Account Services</h2>
+
+    <div class="actions">
+
+        <a href="deposit.html" class="action">
+            <strong>＋ Deposit</strong>
+            Deposit information
+        </a>
+
+        <a href="withdrawal.html" class="action">
+            <strong>↗ Withdrawal</strong>
+            Withdrawal information
+        </a>
+
+        <a href="dashboard.html" class="action">
+            <strong>▦ Dashboard</strong>
+            Account overview
+        </a>
+
+        <a href="education.html" class="action">
+            <strong>📚 Education</strong>
+            Learn about investing
+        </a>
+
+    </div>
+</div>
+
+<div class="container">
+    <h2 class="section-title">Important Information</h2>
+
+    <div class="notice">
+        WISDOM CAPITAL is currently an educational demonstration
+        platform. Market examples and account information are
+        illustrative only. No real deposits, withdrawals or
+        investment transactions are processed through this website.
+        Investment involves risk, including possible loss of capital.
+    </div>
+</div>
+
+<footer>
+    <h3 style="color:#d9b45b;">WISDOM CAPITAL</h3>
+    All Investments. One Platform.
+
+    <br><br>
+    Educational information and market exploration.
+
+    <br>
+    © 2026 WISDOM CAPITAL. All rights reserved.
+</footer>
+
+</body>
+  </html>
