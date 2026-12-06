@@ -1,0 +1,543 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Stocks | WISDOM CAPITAL</title>
+
+<style>
+:root {
+  --bg: #080d18;
+  --panel: #111a2b;
+  --panel2: #162238;
+  --gold: #d9b45b;
+  --text: #f4f6fa;
+  --muted: #9aa8bd;
+  --green: #39c98a;
+  --red: #ff7373;
+  --border: rgba(255,255,255,.09);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: Arial, sans-serif;
+}
+
+header {
+  padding: 20px 6%;
+  background: #0d1524;
+  border-bottom: 1px solid var(--border);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.logo {
+  color: var(--gold);
+  font-size: 21px;
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+nav a {
+  color: #c4cede;
+  text-decoration: none;
+  font-size: 13px;
+}
+
+nav a:hover {
+  color: var(--gold);
+}
+
+.container {
+  width: 90%;
+  max-width: 1150px;
+  margin: auto;
+}
+
+.hero {
+  padding: 55px 0 30px;
+}
+
+.tag {
+  color: var(--gold);
+  font-size: 12px;
+  letter-spacing: 2px;
+  font-weight: bold;
+}
+
+h1 {
+  font-size: clamp(30px, 5vw, 46px);
+  margin: 15px 0;
+}
+
+.hero p, .description {
+  color: var(--muted);
+  line-height: 1.8;
+  max-width: 700px;
+}
+
+.demo-notice {
+  background: rgba(217,180,91,.09);
+  border: 1px solid rgba(217,180,91,.35);
+  color: #f2d99f;
+  padding: 15px;
+  border-radius: 10px;
+  line-height: 1.6;
+  font-size: 13px;
+  margin: 25px 0;
+}
+
+.section-title {
+  margin: 38px 0 18px;
+  font-size: 22px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 17px;
+}
+
+.card {
+  background: var(--panel);
+  border: 1px solid var(--border);
+  padding: 21px;
+  border-radius: 13px;
+}
+
+.card h3 {
+  margin: 0 0 10px;
+}
+
+.muted {
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.stock-symbol {
+  color: var(--gold);
+  font-weight: bold;
+  font-size: 12px;
+}
+
+.price {
+  font-size: 25px;
+  font-weight: bold;
+  margin: 15px 0 7px;
+}
+
+.up {
+  color: var(--green);
+  font-size: 13px;
+}
+
+.down {
+  color: var(--red);
+  font-size: 13px;
+}
+
+.table-wrap {
+  overflow-x: auto;
+  background: var(--panel);
+  border-radius: 13px;
+  border: 1px solid var(--border);
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 550px;
+}
+
+th, td {
+  padding: 17px;
+  text-align: left;
+  border-bottom: 1px solid var(--border);
+  font-size: 13px;
+}
+
+th {
+  color: var(--gold);
+  background: var(--panel2);
+}
+
+td {
+  color: #d5deeb;
+}
+
+.calculator {
+  background: var(--panel);
+  padding: 25px;
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  max-width: 650px;
+}
+
+label {
+  display: block;
+  margin: 17px 0 8px;
+  color: #cbd5e3;
+  font-size: 13px;
+}
+
+input, select {
+  width: 100%;
+  padding: 14px;
+  background: #09111f;
+  color: white;
+  border: 1px solid #2b3a52;
+  border-radius: 8px;
+  font-size: 15px;
+}
+
+button {
+  margin-top: 18px;
+  padding: 14px 20px;
+  width: 100%;
+  border: none;
+  border-radius: 8px;
+  background: var(--gold);
+  color: #101827;
+  font-weight: bold;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+button:hover {
+  opacity: .9;
+}
+
+.result {
+  display: none;
+  background: var(--panel2);
+  padding: 18px;
+  border-radius: 10px;
+  margin-top: 20px;
+  line-height: 1.8;
+}
+
+.result strong {
+  color: var(--gold);
+}
+
+.info-box {
+  background: var(--panel);
+  border: 1px solid var(--border);
+  padding: 22px;
+  border-radius: 13px;
+  margin-top: 20px;
+  line-height: 1.8;
+  color: var(--muted);
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin: 25px 0 50px;
+}
+
+.actions a {
+  background: var(--gold);
+  color: #101827;
+  text-decoration: none;
+  padding: 13px 20px;
+  border-radius: 8px;
+  font-weight: bold;
+  font-size: 13px;
+}
+
+.actions a.secondary {
+  background: var(--panel2);
+  border: 1px solid var(--border);
+  color: white;
+}
+
+footer {
+  border-top: 1px solid var(--border);
+  text-align: center;
+  padding: 28px 15px;
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.8;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">WISDOM CAPITAL</div>
+
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="dashboard.html">Dashboard</a>
+    <a href="crypto.html">Crypto</a>
+    <a href="stocks.html">Stocks</a>
+    <a href="forex.html">Forex</a>
+    <a href="deposit.html">Deposit</a>
+  </nav>
+</header>
+
+<main class="container">
+
+  <section class="hero">
+    <div class="tag">GLOBAL FINANCIAL MARKETS</div>
+    <h1>Stock Market Investments</h1>
+
+    <p>
+      Explore how the stock market works, learn about publicly traded
+      companies and understand how investors evaluate shares,
+      market performance and portfolio risk.
+    </p>
+
+    <div class="demo-notice">
+      <strong>DEMONSTRATION MODE:</strong>
+      WISDOM CAPITAL is currently a website portfolio demonstration.
+      The prices, portfolio examples and calculator results on this page
+      are illustrative, not live market data or actual investment returns.
+      No shares are purchased and no money is accepted.
+    </div>
+  </section>
+
+  <h2 class="section-title">Explore Stock Categories</h2>
+
+  <section class="grid">
+
+    <div class="card">
+      <div class="stock-symbol">TECHNOLOGY</div>
+      <h3>Technology Stocks</h3>
+      <p class="muted">
+        Shares in companies that develop software, computers,
+        artificial intelligence and digital services.
+      </p>
+    </div>
+
+    <div class="card">
+      <div class="stock-symbol">HEALTHCARE</div>
+      <h3>Healthcare Stocks</h3>
+      <p class="muted">
+        Companies involved in healthcare services,
+        medical equipment and pharmaceutical research.
+      </p>
+    </div>
+
+    <div class="card">
+      <div class="stock-symbol">ENERGY</div>
+      <h3>Energy Stocks</h3>
+      <p class="muted">
+        Businesses involved in oil, gas, renewable energy
+        and other energy-related industries.
+      </p>
+    </div>
+
+    <div class="card">
+      <div class="stock-symbol">CONSUMER</div>
+      <h3>Consumer Stocks</h3>
+      <p class="muted">
+        Companies that produce everyday goods,
+        food, household products and retail services.
+      </p>
+    </div>
+
+  </section>
+
+  <h2 class="section-title">Example Market Watchlist</h2>
+
+  <p class="muted">
+    The following is a fictional interface example.
+    These are not current stock prices or trading signals.
+  </p>
+
+  <section class="grid">
+
+    <div class="card">
+      <div class="stock-symbol">DEMO · TECH</div>
+      <h3>Technology Company A</h3>
+      <div class="price">$185.40</div>
+      <div class="up">+1.25% example movement</div>
+    </div>
+
+    <div class="card">
+      <div class="stock-symbol">DEMO · HEALTHCARE</div>
+      <h3>Healthcare Company B</h3>
+      <div class="price">$92.75</div>
+      <div class="down">−0.65% example movement</div>
+    </div>
+
+    <div class="card">
+      <div class="stock-symbol">DEMO · ENERGY</div>
+      <h3>Energy Company C</h3>
+      <div class="price">$74.20</div>
+      <div class="up">+0.80% example movement</div>
+    </div>
+
+  </section>
+
+  <h2 class="section-title">Example Portfolio Overview</h2>
+
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr>
+          <th>Asset</th>
+          <th>Example Allocation</th>
+          <th>Example Value</th>
+          <th>Status</th>
+        </tr>
+      </thead>
+
+      <tbody>
+        <tr>
+          <td>Technology</td>
+          <td>40%</td>
+          <td>$4,000</td>
+          <td>Demo</td>
+        </tr>
+
+        <tr>
+          <td>Healthcare</td>
+          <td>25%</td>
+          <td>$2,500</td>
+          <td>Demo</td>
+        </tr>
+
+        <tr>
+          <td>Energy</td>
+          <td>20%</td>
+          <td>$2,000</td>
+          <td>Demo</td>
+        </tr>
+
+        <tr>
+          <td>Consumer</td>
+          <td>15%</td>
+          <td>$1,500</td>
+          <td>Demo</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2 class="section-title">Investment Returns Simulator</h2>
+
+  <p class="description">
+    Test how different market movements could affect an example
+    investment. You can enter a positive or negative percentage.
+  </p>
+
+  <div class="calculator">
+
+    <label for="amount">Example investment amount (USD)</label>
+    <input type="number" id="amount" value="1000" min="0" step="0.01">
+
+    <label for="change">Example market movement (%)</label>
+    <input type="number" id="change" value="8" step="0.01">
+
+    <button onclick="calculateReturn()">Calculate Example Result</button>
+
+    <div class="result" id="result"></div>
+
+    <p class="muted">
+      This calculator is for education and demonstration only.
+      It does not predict market performance or create an investment.
+    </p>
+
+  </div>
+
+  <h2 class="section-title">Understanding Stock Market Risk</h2>
+
+  <div class="info-box">
+    <strong style="color:#d9b45b">Why do stock prices change?</strong>
+    <p>
+      Stock prices can change because of company earnings,
+      economic conditions, interest rates, investor expectations
+      and events affecting an industry.
+    </p>
+
+    <strong style="color:#d9b45b">Can investors lose money?</strong>
+    <p>
+      Yes. A share price can fall below the price at which
+      an investor purchased it. Investors may lose some or
+      all of the money they put into an investment.
+    </p>
+
+    <strong style="color:#d9b45b">Are returns guaranteed?</strong>
+    <p>
+      No. Stock market returns are uncertain.
+      Past performance does not guarantee future results.
+    </p>
+  </div>
+
+  <h2 class="section-title">Continue Exploring WISDOM CAPITAL</h2>
+
+  <div class="actions">
+    <a href="crypto.html">Explore Crypto</a>
+    <a href="forex.html" class="secondary">Explore Forex</a>
+    <a href="dashboard.html" class="secondary">View Dashboard</a>
+    <a href="education.html" class="secondary">Financial Education</a>
+  </div>
+
+</main>
+
+<footer>
+  <strong style="color:#d9b45b">WISDOM CAPITAL</strong><br>
+  All Investments. One Platform.<br>
+  Educational demonstration only. No real investments or transactions.<br>
+  © 2026 WISDOM CAPITAL. All rights reserved.
+</footer>
+
+<script>
+function calculateReturn() {
+  const amount = Number(document.getElementById("amount").value);
+  const change = Number(document.getElementById("change").value);
+  const result = document.getElementById("result");
+
+  if (!Number.isFinite(amount) ||
+      !Number.isFinite(change) ||
+      amount <= 0 ||
+      change < -100) {
+    result.style.display = "block";
+    result.innerHTML =
+      "Please enter an amount above zero and a market movement of at least -100%.";
+    return;
+  }
+
+  const movement = amount * (change / 100);
+  const finalValue = amount + movement;
+  const sign = movement >= 0 ? "+" : "−";
+
+  result.style.display = "block";
+
+  result.innerHTML = `
+    <strong>Illustrative Result</strong><br><br>
+    Starting amount: $${amount.toFixed(2)}<br>
+    Market movement: ${change.toFixed(2)}%<br>
+    Example gain or loss: ${sign}$${Math.abs(movement).toFixed(2)}<br>
+    <strong>Example final value: $${finalValue.toFixed(2)}</strong>
+    <br><br>
+    <span class="muted">
+      This is a mathematical illustration, not an actual investment return.
+    </span>
+  `;
+}
+</script>
+
+</body>
+                                            </html>
