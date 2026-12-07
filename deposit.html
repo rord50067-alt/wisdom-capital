@@ -564,3 +564,109 @@ function previewDeposit() {
 
 </body>
 </html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Deposit | Wisdom Capital</title>
+
+<style>
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #071426;
+  color: white;
+  text-align: center;
+}
+
+header {
+  padding: 25px;
+  background: #0d2038;
+  color: #d4af37;
+  font-size: 25px;
+  font-weight: bold;
+}
+
+.container {
+  max-width: 420px;
+  margin: 40px auto;
+  padding: 25px;
+  background: #102641;
+  border-radius: 18px;
+}
+
+h2 {
+  color: #d4af37;
+}
+
+.account {
+  background: #071426;
+  padding: 20px;
+  border-radius: 12px;
+  margin: 20px 0;
+  line-height: 2;
+}
+
+button {
+  background: #d4af37;
+  color: #071426;
+  border: none;
+  padding: 14px 25px;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+  margin: 8px;
+}
+
+.back {
+  color: #d4af37;
+  text-decoration: none;
+}
+
+.note {
+  font-size: 13px;
+  color: #cccccc;
+  margin-top: 25px;
+}
+</style>
+</head>
+
+<body>
+
+<header>WISDOM CAPITAL</header>
+
+<div class="container">
+  <h2>Bank Transfer</h2>
+  <p>Transfer to the account below:</p>
+
+  <div class="account">
+    <strong>Bank:</strong> OPay<br>
+    <strong>Account Name:</strong><br>
+    Onyedikachi Wisdom Paul<br>
+    <strong>Account Number:</strong><br>
+    <span id="account">8072196935</span>
+  </div>
+
+  <button onclick="copyAccount()">Copy Account Number</button>
+
+  <p class="note">
+    Please confirm the account name before transferring.
+    This is a manual payment to the website operator.
+    Transfers are not automatically credited as investments.
+  </p>
+
+  <br>
+  <a class="back" href="index.html">← Back to Home</a>
+</div>
+
+<script>
+function copyAccount() {
+  navigator.clipboard.writeText("8072196935")
+    .then(() => alert("Account number copied!"))
+    .catch(() => alert("Account number: 8072196935"));
+}
+</script>
+
+</body>
+</html>
