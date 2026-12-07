@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>About Wisdom Capital</title>
+
+<style>
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #071426;
+  color: white;
+}
+
+header {
+  background: #0d2038;
+  padding: 25px;
+  text-align: center;
+  color: #d4af37;
+  font-size: 24px;
+  font-weight: bold;
+}
+
+main {
+  max-width: 600px;
+  margin: 40px auto;
+  padding: 25px;
+}
+
+.card {
+  background: #102641;
+  padding: 25px;
+  border-radius: 15px;
+  line-height: 1.8;
+}
+
+h2 {
+  color: #d4af37;
+}
+
+a {
+  color: #d4af37;
+  text-decoration: none;
+}
+</style>
+</head>
+
+<body>
+
+<header>WISDOM CAPITAL</header>
+
+<main>
+  <div class="card">
+    <h2>About Us</h2>
+
+    <p>
+      Wisdom Capital is a financial education platform
+      designed to help people explore financial markets,
+      understand investment concepts, and learn about
+      portfolio management.
+    </p>
+
+    <p>
+      Our goal is to make financial knowledge easier
+      to understand through simple tools and an
+      accessible digital experience.
+    </p>
+
+    <h2>Our Vision</h2>
+
+    <p>
+      To make financial education accessible and
+      understandable for everyone.
+    </p>
+
+    <h2>Our Values</h2>
+
+    <p>
+      Transparency, learning, responsibility,
+      and continuous improvement.
+    </p>
+
+    <a href="index.html">← Back to Home</a>
+  </div>
+</main>
+
+</body>
+</html>
