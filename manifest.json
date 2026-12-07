@@ -1,0 +1,11 @@
+{
+  "name": "Wisdom Capital",
+  "short_name": "Wisdom Capital",
+  "description": "Wisdom Capital financial education platform",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#071426",
+  "theme_color": "#071426",
+  "orientation": "portrait"
+}
